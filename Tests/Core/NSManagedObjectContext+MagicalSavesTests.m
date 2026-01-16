@@ -36,7 +36,7 @@
 
         expect(insertedObjectID).toNot.beNil();
         expect([insertedObjectID isTemporaryID]).to.beFalsy();
-        
+
         [childContext MR_saveOnlySelfAndWait];
 
         [childContextSavedExpectation fulfill];

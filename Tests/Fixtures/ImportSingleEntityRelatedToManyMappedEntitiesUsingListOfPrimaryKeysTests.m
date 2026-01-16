@@ -26,18 +26,18 @@
     NSManagedObjectContext *context = [NSManagedObjectContext MR_defaultContext];
 
     MappedEntity *related = nil;
-    for (int i = 0; i < 10; i++) 
+    for (int i = 0; i < 10; i++)
     {
         MappedEntity *testMappedEntity = [MappedEntity createInContext:context];
         testMappedEntity.testMappedEntityIDValue = i;
         testMappedEntity.sampleAttribute = [NSString stringWithFormat:@"test attribute %d", i];
         related = testMappedEntity;
     }
-    
+
     SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey *entity = [SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey createInContext:context];
     entity.testPrimaryKeyValue = 84;
     [entity addMappedEntitiesObject:related];
-    
+
     [context MR_saveToPersistentStoreAndWait];
 }
 
@@ -45,7 +45,7 @@
 {
     SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey *testEntity = [[self testEntityClass] MR_importFromObject:self.testEntityData];
     [[NSManagedObjectContext MR_defaultContext] MR_saveToPersistentStoreAndWait];
-    
+
     assertThat([SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey numberOfEntities], is(equalToInteger(1)));
     assertThat([MappedEntity numberOfEntities], is(equalToInteger(10)));
 
@@ -63,7 +63,7 @@
 //
 //    assertThat([SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey numberOfEntities], is(equalToInteger(1)));
 //    assertThat([MappedEntity numberOfEntities], is(equalToInteger(10)));
-//               
+//
 //    assertThat(testEntity, is(notNilValue()));
 //    assertThat(testEntity.testPrimaryKey, is(equalToInteger(84)));
 //    assertThat(testEntity.mappedEntities, hasCountOf(5));
@@ -78,9 +78,9 @@
 //{
 //    SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey *testEntity =
 //    [SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey findFirstByAttribute:@"testPrimaryKey" withValue:[NSNumber numberWithInt:84]];
-//    
+//
 //    assertThat(testEntity, is(notNilValue()));
-//    
+//
 //    [testEntity MR_updateValuesForKeysWithObject:self.testEntityData];
 //}
 

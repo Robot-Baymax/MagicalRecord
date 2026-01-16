@@ -10,24 +10,24 @@
 #endif
 
 extern const struct SingleEntityWithNoRelationshipsAttributes {
-	__unsafe_unretained NSString *booleanAsStringTestAttribute;
-	__unsafe_unretained NSString *booleanTestAttribute;
-	__unsafe_unretained NSString *colorTestAttribute;
-	__unsafe_unretained NSString *dateTestAttribute;
-	__unsafe_unretained NSString *dateWithCustomFormat;
-	__unsafe_unretained NSString *decimalTestAttribute;
-	__unsafe_unretained NSString *doubleTestAttribute;
-	__unsafe_unretained NSString *floatTestAttribute;
-	__unsafe_unretained NSString *int16TestAttribute;
-	__unsafe_unretained NSString *int32TestAttribute;
-	__unsafe_unretained NSString *int64TestAttribute;
-	__unsafe_unretained NSString *mappedStringAttribute;
-	__unsafe_unretained NSString *notInJsonAttribute;
-	__unsafe_unretained NSString *nullTestAttribute;
-	__unsafe_unretained NSString *numberAsStringTestAttribute;
-	__unsafe_unretained NSString *stringTestAttribute;
-	__unsafe_unretained NSString *unixTime13TestAttribute;
-	__unsafe_unretained NSString *unixTimeTestAttribute;
+    __unsafe_unretained NSString *booleanAsStringTestAttribute;
+    __unsafe_unretained NSString *booleanTestAttribute;
+    __unsafe_unretained NSString *colorTestAttribute;
+    __unsafe_unretained NSString *dateTestAttribute;
+    __unsafe_unretained NSString *dateWithCustomFormat;
+    __unsafe_unretained NSString *decimalTestAttribute;
+    __unsafe_unretained NSString *doubleTestAttribute;
+    __unsafe_unretained NSString *floatTestAttribute;
+    __unsafe_unretained NSString *int16TestAttribute;
+    __unsafe_unretained NSString *int32TestAttribute;
+    __unsafe_unretained NSString *int64TestAttribute;
+    __unsafe_unretained NSString *mappedStringAttribute;
+    __unsafe_unretained NSString *notInJsonAttribute;
+    __unsafe_unretained NSString *nullTestAttribute;
+    __unsafe_unretained NSString *numberAsStringTestAttribute;
+    __unsafe_unretained NSString *stringTestAttribute;
+    __unsafe_unretained NSString *unixTime13TestAttribute;
+    __unsafe_unretained NSString *unixTimeTestAttribute;
 } SingleEntityWithNoRelationshipsAttributes;
 
 @interface SingleEntityWithNoRelationshipsID : NSManagedObjectID {}

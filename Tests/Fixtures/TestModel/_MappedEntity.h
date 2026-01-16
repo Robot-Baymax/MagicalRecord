@@ -4,14 +4,14 @@
 #import <CoreData/CoreData.h>
 
 extern const struct MappedEntityAttributes {
-	__unsafe_unretained NSString *mappedEntityID;
-	__unsafe_unretained NSString *nestedAttribute;
-	__unsafe_unretained NSString *sampleAttribute;
-	__unsafe_unretained NSString *testMappedEntityID;
+    __unsafe_unretained NSString *mappedEntityID;
+    __unsafe_unretained NSString *nestedAttribute;
+    __unsafe_unretained NSString *sampleAttribute;
+    __unsafe_unretained NSString *testMappedEntityID;
 } MappedEntityAttributes;
 
 extern const struct MappedEntityUserInfo {
-	__unsafe_unretained NSString *relatedByAttribute;
+    __unsafe_unretained NSString *relatedByAttribute;
 } MappedEntityUserInfo;
 
 @interface MappedEntityID : NSManagedObjectID {}

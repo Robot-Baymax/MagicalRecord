@@ -48,12 +48,12 @@
 {
     NSString *path = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES)[0];
     path = [path stringByAppendingPathComponent:@"TestStore.sqlite"];
-    
+
     NSPersistentStoreCoordinator *testCoordinator = [NSPersistentStoreCoordinator MR_coordinatorWithSqliteStoreAtURL:[NSURL fileURLWithPath:path]];
-    
+
     NSUInteger persistentStoreCount = [[testCoordinator persistentStores] count];
     XCTAssertEqual(persistentStoreCount, (NSUInteger)1, @"Expected there to be 1 persistent store, sadly there are %tu", persistentStoreCount);
-    
+
     NSPersistentStore *store = [[testCoordinator persistentStores] firstObject];
     NSString *storeType = [store type];
     XCTAssertEqualObjects(storeType, NSSQLiteStoreType, @"Store type should be NSSQLiteStoreType, instead is %@", storeType);
@@ -83,7 +83,7 @@
     XCTAssertEqualObjects(firstStoreType, NSSQLiteStoreType, @"First store type should be NSSQLiteStoreType, instead is %@", firstStoreType);
 
     [testCoordinator MR_addInMemoryStore];
-    
+
     persistentStoreCount = [[testCoordinator persistentStores] count];
     XCTAssertEqual(persistentStoreCount, (NSUInteger)2, @"Expected there to be 2 persistent store, sadly there are %tu", persistentStoreCount);
 

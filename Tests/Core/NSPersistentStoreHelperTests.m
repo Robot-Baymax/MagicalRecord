@@ -29,7 +29,7 @@
     NSString *expectedStorePath = [applicationLibraryDirectory stringByAppendingPathComponent:kMagicalRecordDefaultStoreFileName];
     NSURL *expectedStoreUrl = [NSURL fileURLWithPath:expectedStorePath];
     NSURL *defaultStoreUrl = [NSPersistentStore MR_defaultLocalStoreUrl];
-    
+
     XCTAssertEqualObjects(defaultStoreUrl, expectedStoreUrl, @"Store URL should be %@, actually is %@", [expectedStoreUrl absoluteString], [defaultStoreUrl absoluteString]);
 }
 
@@ -44,7 +44,7 @@
 
     NSURL *expectedFoundStoreUrl = [NSURL fileURLWithPath:expectedStorePath];
     NSURL *foundStoreUrl = [NSPersistentStore MR_urlForStoreName:storeFileName];
-    
+
     XCTAssertEqualObjects(foundStoreUrl, expectedFoundStoreUrl, @"Found store URL should be %@, actually is %@", [expectedFoundStoreUrl absoluteString], [foundStoreUrl absoluteString]);
 
     [MagicalRecordTestHelpers removeStoreFilesForStoreAtURL:[NSURL fileURLWithPath:expectedStorePath]];
@@ -73,7 +73,7 @@
 
     NSURL *expectedStoreUrl = [NSURL fileURLWithPath:expectedStorePath];
     NSURL *foundStoreUrl = [NSPersistentStore MR_urlForStoreName:storeFileName];
-    
+
     XCTAssertEqualObjects(foundStoreUrl, expectedStoreUrl, @"Found store URL should be %@, actually is %@", [expectedStoreUrl absoluteString], [foundStoreUrl absoluteString]);
 
     [MagicalRecordTestHelpers removeStoreFilesForStoreAtURL:[NSURL fileURLWithPath:expectedStorePath]];

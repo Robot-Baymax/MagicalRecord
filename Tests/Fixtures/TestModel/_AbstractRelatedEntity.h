@@ -4,7 +4,7 @@
 #import <CoreData/CoreData.h>
 
 extern const struct AbstractRelatedEntityAttributes {
-	__unsafe_unretained NSString *sampleBaseAttribute;
+    __unsafe_unretained NSString *sampleBaseAttribute;
 } AbstractRelatedEntityAttributes;
 
 @interface AbstractRelatedEntityID : NSManagedObjectID {}

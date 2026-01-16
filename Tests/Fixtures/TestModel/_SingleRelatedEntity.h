@@ -4,14 +4,14 @@
 #import <CoreData/CoreData.h>
 
 extern const struct SingleRelatedEntityAttributes {
-	__unsafe_unretained NSString *mappedStringAttribute;
+    __unsafe_unretained NSString *mappedStringAttribute;
 } SingleRelatedEntityAttributes;
 
 extern const struct SingleRelatedEntityRelationships {
-	__unsafe_unretained NSString *testAbstractToManyRelationship;
-	__unsafe_unretained NSString *testAbstractToOneRelationship;
-	__unsafe_unretained NSString *testConcreteToManyRelationship;
-	__unsafe_unretained NSString *testConcreteToOneRelationship;
+    __unsafe_unretained NSString *testAbstractToManyRelationship;
+    __unsafe_unretained NSString *testAbstractToOneRelationship;
+    __unsafe_unretained NSString *testConcreteToManyRelationship;
+    __unsafe_unretained NSString *testConcreteToOneRelationship;
 } SingleRelatedEntityRelationships;
 
 @class AbstractRelatedEntity;

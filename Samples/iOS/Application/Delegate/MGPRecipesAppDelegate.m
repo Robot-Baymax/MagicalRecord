@@ -36,7 +36,7 @@ static NSString * const kRecipesStoreName = @"Recipes.sqlite";
 	if (![fileManager fileExistsAtPath:[storeURL path]])
     {
 		NSString *defaultStorePath = [[NSBundle mainBundle] pathForResource:[kRecipesStoreName stringByDeletingPathExtension] ofType:[kRecipesStoreName pathExtension]];
-        
+
 		if (defaultStorePath)
         {
             NSError *error;

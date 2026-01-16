@@ -4,7 +4,7 @@
 #import <CoreData/CoreData.h>
 
 extern const struct SingleEntityRelatedToMappedEntityWithNestedMappedAttributesRelationships {
-	__unsafe_unretained NSString *mappedEntity;
+    __unsafe_unretained NSString *mappedEntity;
 } SingleEntityRelatedToMappedEntityWithNestedMappedAttributesRelationships;
 
 @class MappedEntity;

@@ -4,12 +4,12 @@
 #import <CoreData/CoreData.h>
 
 extern const struct SingleEntityRelatedToMappedEntityWithSecondaryMappingsAttributes {
-	__unsafe_unretained NSString *secondaryMappedAttribute;
+    __unsafe_unretained NSString *secondaryMappedAttribute;
     __unsafe_unretained NSString *notImportedAttribute;
 } SingleEntityRelatedToMappedEntityWithSecondaryMappingsAttributes;
 
 extern const struct SingleEntityRelatedToMappedEntityWithSecondaryMappingsRelationships {
-	__unsafe_unretained NSString *mappedRelationship;
+    __unsafe_unretained NSString *mappedRelationship;
 } SingleEntityRelatedToMappedEntityWithSecondaryMappingsRelationships;
 
 @class MappedEntity;

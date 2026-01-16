@@ -5,13 +5,13 @@
 
 
 extern const struct IngredientAttributes {
-	__unsafe_unretained NSString *amount;
-	__unsafe_unretained NSString *displayOrder;
-	__unsafe_unretained NSString *name;
+    __unsafe_unretained NSString *amount;
+    __unsafe_unretained NSString *displayOrder;
+    __unsafe_unretained NSString *name;
 } IngredientAttributes;
 
 extern const struct IngredientRelationships {
-	__unsafe_unretained NSString *recipe;
+    __unsafe_unretained NSString *recipe;
 } IngredientRelationships;
 
 extern const struct IngredientFetchedProperties {

@@ -246,7 +246,7 @@
 
     [MagicalRecord saveWithBlock:^(NSManagedObjectContext *localContext) {
         NSManagedObject *changed = [localContext objectWithID:objectId];
-        
+
         [changed setValue:@NO forKey:kTestAttributeKey];
     } completion:^(BOOL contextDidSave, NSError *error) {
         [rootSavingContext performBlock:^{

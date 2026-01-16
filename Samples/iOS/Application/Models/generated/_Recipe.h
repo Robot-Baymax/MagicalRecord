@@ -5,17 +5,17 @@
 
 
 extern const struct RecipeAttributes {
-	__unsafe_unretained NSString *instructions;
-	__unsafe_unretained NSString *name;
-	__unsafe_unretained NSString *overview;
-	__unsafe_unretained NSString *prepTime;
-	__unsafe_unretained NSString *thumbnailImage;
+    __unsafe_unretained NSString *instructions;
+    __unsafe_unretained NSString *name;
+    __unsafe_unretained NSString *overview;
+    __unsafe_unretained NSString *prepTime;
+    __unsafe_unretained NSString *thumbnailImage;
 } RecipeAttributes;
 
 extern const struct RecipeRelationships {
-	__unsafe_unretained NSString *image;
-	__unsafe_unretained NSString *ingredients;
-	__unsafe_unretained NSString *type;
+    __unsafe_unretained NSString *image;
+    __unsafe_unretained NSString *ingredients;
+    __unsafe_unretained NSString *type;
 } RecipeRelationships;
 
 extern const struct RecipeFetchedProperties {

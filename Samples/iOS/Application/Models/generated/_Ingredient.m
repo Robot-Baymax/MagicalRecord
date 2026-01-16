@@ -41,7 +41,7 @@ const struct IngredientFetchedProperties IngredientFetchedProperties = {
 
 + (NSSet*)keyPathsForValuesAffectingValueForKey:(NSString*)key {
 	NSSet *keyPaths = [super keyPathsForValuesAffectingValueForKey:key];
-	
+
 	if ([key isEqualToString:@"displayOrderValue"]) {
 		NSSet *affectingKey = [NSSet setWithObject:@"displayOrder"];
 		keyPaths = [keyPaths setByAddingObjectsFromSet:affectingKey];
@@ -96,7 +96,7 @@ const struct IngredientFetchedProperties IngredientFetchedProperties = {
 
 @dynamic recipe;
 
-	
+
 
 
 

@@ -81,7 +81,7 @@
 
     [context performBlockAndWait:^{
         [self p_createSampleData:numberOfTestEntitiesToCreate inContext:context];
-        
+
         NSNumber *entityCount = [SingleRelatedEntity MR_numberOfEntitiesWithContext:context];
         XCTAssertEqualObjects(entityCount, @(numberOfTestEntitiesToCreate), @"Expected numberOfEntities to be %zd, got %@", numberOfTestEntitiesToCreate, entityCount);
     }];

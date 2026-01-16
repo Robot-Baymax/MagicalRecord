@@ -37,9 +37,9 @@
 - (void) testCreateDefaultCoreDataStack
 {
     [MagicalRecord setupCoreDataStack];
-    
+
     [self assertDefaultStack];
-    
+
     NSPersistentStore *defaultStore = [NSPersistentStore MR_defaultPersistentStore];
     NSURL *defaultStoreURL = defaultStore.URL;
 
@@ -53,9 +53,9 @@
 - (void) testCreateInMemoryCoreDataStack
 {
     [MagicalRecord setupCoreDataStackWithInMemoryStore];
-    
+
     [self assertDefaultStack];
-    
+
     NSPersistentStore *defaultStore = [NSPersistentStore MR_defaultPersistentStore];
     XCTAssertEqual([defaultStore type], NSInMemoryStoreType, @"Default store should be of type NSInMemoryStoreType");
 
@@ -68,9 +68,9 @@
     NSURL *testStoreURL = [NSPersistentStore MR_urlForStoreName:testStoreName];
 
     [MagicalRecord setupCoreDataStackWithStoreNamed:testStoreName];
-    
+
     [self assertDefaultStack];
-    
+
     NSPersistentStore *defaultStore = [NSPersistentStore MR_defaultPersistentStore];
     XCTAssertEqual([defaultStore type], NSSQLiteStoreType, @"Default store should be of type NSSQLiteStoreType");
     XCTAssertEqualObjects(defaultStore.URL, testStoreURL, @"Default store should have the same URL as the one that was passed to it");
@@ -104,7 +104,7 @@
 {
     errorHandlerWasCalled_ = NO;
     [MagicalRecord setErrorHandlerTarget:self action:@selector(magicalRecordErrorHandlerTest:)];
-    
+
     NSError *testError = [NSError errorWithDomain:@"MRTests" code:1000 userInfo:nil];
     [MagicalRecord handleErrors:testError];
 

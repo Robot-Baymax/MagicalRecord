@@ -4,15 +4,15 @@
 #import <CoreData/CoreData.h>
 
 extern const struct SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyAttributes {
-	__unsafe_unretained NSString *testPrimaryKey;
+    __unsafe_unretained NSString *testPrimaryKey;
 } SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyAttributes;
 
 extern const struct SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyRelationships {
-	__unsafe_unretained NSString *mappedEntities;
+    __unsafe_unretained NSString *mappedEntities;
 } SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyRelationships;
 
 extern const struct SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyUserInfo {
-	__unsafe_unretained NSString *relatedByAttribute;
+    __unsafe_unretained NSString *relatedByAttribute;
 } SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKeyUserInfo;
 
 @class MappedEntity;

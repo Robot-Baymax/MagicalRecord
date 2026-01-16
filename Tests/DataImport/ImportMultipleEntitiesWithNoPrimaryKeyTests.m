@@ -22,7 +22,7 @@
 - (void)setUp
 {
     [super setUp];
-    
+
     self.arrayOfTestEntity = [SingleEntityWithNoRelationships MR_importFromArray:self.testEntityData];
 }
 

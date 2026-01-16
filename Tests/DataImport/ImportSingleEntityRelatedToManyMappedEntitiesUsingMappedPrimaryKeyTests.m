@@ -23,7 +23,7 @@
 - (void)testImportData
 {
     SingleEntityRelatedToManyMappedEntitiesUsingMappedPrimaryKey *entity = [[self testEntityClass] MR_importFromObject:self.testEntityData inContext:[NSManagedObjectContext MR_defaultContext]];
-    
+
     XCTAssertNotNil(entity, @"Entity should not be nil");
 
     XCTestExpectation *expectation = [self expectationWithDescription:@"Wait for managed object context"];

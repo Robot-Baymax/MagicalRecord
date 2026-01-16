@@ -45,7 +45,7 @@ const struct RecipeFetchedProperties RecipeFetchedProperties = {
 
 + (NSSet*)keyPathsForValuesAffectingValueForKey:(NSString*)key {
 	NSSet *keyPaths = [super keyPathsForValuesAffectingValueForKey:key];
-	
+
 
 	return keyPaths;
 }
@@ -90,24 +90,24 @@ const struct RecipeFetchedProperties RecipeFetchedProperties = {
 
 @dynamic image;
 
-	
+
 
 @dynamic ingredients;
 
-	
+
 - (NSMutableSet*)ingredientsSet {
 	[self willAccessValueForKey:@"ingredients"];
-  
+
 	NSMutableSet *result = (NSMutableSet*)[self mutableSetValueForKey:@"ingredients"];
-  
+
 	[self didAccessValueForKey:@"ingredients"];
 	return result;
 }
-	
+
 
 @dynamic type;
 
-	
+
 
 
 

@@ -5,7 +5,7 @@
 #import "AbstractRelatedEntity.h"
 
 extern const struct ConcreteRelatedEntityAttributes {
-	__unsafe_unretained NSString *sampleConcreteAttribute;
+    __unsafe_unretained NSString *sampleConcreteAttribute;
 } ConcreteRelatedEntityAttributes;
 
 @interface ConcreteRelatedEntityID : AbstractRelatedEntityID {}
